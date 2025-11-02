@@ -1,0 +1,56 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.color-picker {
+  text-align: center;
+  font-family: sans-serif;
+  margin-top: 40px;
+}
+
+.color-list {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.color-item {
+  width: 150px;
+  height: 150px;
+  border-radius: 8px;
+  cursor: pointer;
+  position: relative;
+  outline: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* ✨ Hover animation: scale up the color block */
+.color-item:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* When focused (via keyboard), also scale up */
+.color-item.focused {
+  transform: scale(1.1);
+  border: 3px solid black;
+}
+
+/* Text inside color blocks */
+.color-code {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-weight: bold;
+  text-shadow: 1px 1px 3px black;
+  text-align: center;
+  width: 100%;
+}
+
+
